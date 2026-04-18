@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dental Trends | Dental Clinic in Dombivli</title>
+  <meta name="description" content="Dental Trends is a 5.0 rated multi‑speciality dental clinic in Dombivli offering implants, root canals, braces, smile makeovers and paediatric dentistry." />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --primary: #1b84f2;
+      --primary-dark: #0d63c0;
+      --accent: #33c79f;
+      --bg: #020617;
+      --text: #0f172a;
+      --muted: #6b7280;
+      --card-bg: #ffffff;
+      --border-dark: rgba(55, 65, 81, 0.9);
+      --border-light: rgba(148, 163, 184, 0.6);
+      --shadow-soft: 0 24px 60px rgba(15, 23, 42, 0.35);
+      --radius-lg: 22px;
+      --radius-pill: 999px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-size: 16px; 
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      background-color: var(--bg);
+      
+      /* ADDED: AI-Generated Abstract Background with a dark overlay for perfect text readability */
+      background-image: 
+        linear-gradient(rgba(2, 6, 23, 0.85), rgba(2, 6, 23, 0.95)),
+        url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 18px 16px 100px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 20px;
+      margin-bottom: 24px;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(20px);
+      border-radius: 18px;
+      border: 1px solid var(--border-light);
+      box-shadow: 0 20px 40px rgba(15, 23, 42, 0.6);
+      position: sticky;
+      top: 12px;
+      z-index: 20;
+      color: #e5e7eb;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-logo {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      background: conic-gradient(from 150deg, #1b84f2, #33c79f, #6366f1, #1b84f2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 20px;
+      box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.7);
+    }
+
+    .brand-text-main {
+      font-weight: 600;
+      font-size: 20px; 
+      letter-spacing: 0.01em;
+    }
+
+    .brand-text-sub {
+      font-size: 13px; 
+      color: #9ca3af;
+    }
+
+    .nav-center {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .nav-link {
+      font-size: 15px; 
+      color: #9ca3af;
+      padding: 8px 14px;
+      border-radius: 999px;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: #e5e7eb;
+      background: rgba(148, 163, 184, 0.25);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .badge-rating {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      background: rgba(22, 163, 74, 0.18);
+      font-size: 14px; 
+      color: #bbf7d0;
+      border: 1px solid rgba(74, 222, 128, 0.45);
+      gap: 6px;
+    }
+
+    .badge-star {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #facc15, #f97316);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      color: #0b1120;
+      font-weight: 700;
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 18px; 
+      border-radius: var(--radius-pill);
+      font-size: 15px; 
+      font-weight: 500;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: #ffffff;
+      box-shadow: 0 16px 35px rgba(37, 99, 235, 0.6);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 20px 45px rgba(37, 99, 235, 0.8);
+    }
+
+    .btn-outline {
+      background: rgba(15, 23, 42, 0.4);
+      border-color: rgba(148, 163, 184, 0.9);
+      color: #e5e7eb;
+    }
+
+    .btn-outline:hover {
+      background: rgba(15, 23, 42, 0.7);
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.7);
+    }
+
+    .btn-icon {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-icon svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    /* HERO */
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 24px;
+      margin-top: 24px;
+      align-items: center;
+    }
+
+    .hero-left {
+      padding: 32px 28px; 
+      border-radius: 26px;
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.9), rgba(30, 41, 59, 0.85));
+      border: 1px solid var(--border-light);
+      box-shadow: var(--shadow-soft);
+      backdrop-filter: blur(10px);
+    }
+
+    .hero-title {
+      font-size: clamp(30px, 4.5vw, 44px); 
+      line-height: 1.15;
+      font-weight: 700;
+      margin: 0 0 14px;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+
+    .hero-highlight {
+      background: linear-gradient(135deg, #60a5fa, #a78bfa);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 18px; 
+      color: #cbd5e1;
+      margin-bottom: 22px;
+      max-width: 580px;
+    }
+
+    .hero-subtitle strong {
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .hero-note {
+      font-size: 14px; 
+      color: #94a3b8;
+    }
+
+    .hero-right {
+      padding: 24px 20px;
+      border-radius: 24px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid var(--border-light);
+      box-shadow: var(--shadow-soft);
+      color: #e5e7eb;
+      backdrop-filter: blur(10px);
+    }
+
+    .hero-small-title {
+      font-size: 22px; 
+      font-weight: 600;
+      margin: 0 0 8px;
+    }
+
+    .hero-small-text {
+      font-size: 16px; 
+      color: #cbd5f5;
+      margin: 0 0 14px;
+    }
+
+    .contact-list {
+      list-style: none;
+      padding-left: 0;
+      margin: 0;
+      font-size: 16px; 
+      color: #d1d5db;
+    }
+
+    .contact-list li {
+      margin-bottom: 10px;
+    }
+
+    /* SECTIONS */
+    .section {
+      margin-top: 36px;
+      background: rgba(15, 23, 42, 0.85);
+      border-radius: 26px;
+      border: 1px solid var(--border-light);
+      box-shadow: var(--shadow-soft);
+      padding: 28px 24px 24px;
+      color: #e5e7eb;
+      backdrop-filter: blur(12px);
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .section-title {
+      font-size: 26px; 
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .section-subtitle {
+      font-size: 16px; 
+      color: #cbd5f5;
+    }
+
+    .section-badge {
+      font-size: 14px; 
+      color: #9ca3af;
+      padding: 4px 10px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      border-radius: 999px;
+    }
+
+    /* HIGHLIGHT BANNER (BRACES & ALIGNERS) */
+    .featured-service {
+      background: linear-gradient(135deg, rgba(30, 58, 138, 0.5), rgba(15, 23, 42, 0.9));
+      border: 1px solid rgba(245, 158, 11, 0.6); 
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 12px 30px rgba(245, 158, 11, 0.1);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .featured-service::before {
+      content: "★ HIGHLIGHT";
+      position: absolute;
+      top: 0;
+      right: 24px;
+      background: #f59e0b; 
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 14px;
+      border-bottom-left-radius: 8px;
+      border-bottom-right-radius: 8px;
+      letter-spacing: 0.05em;
+    }
+
+    .featured-title {
+      font-size: 24px;
+      font-weight: 700;
+      color: #fcd34d; 
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .featured-bullets {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      color: #e5e7eb;
+      font-size: 16px;
+    }
+
+    .featured-bullets li {
+      margin-bottom: 10px;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      line-height: 1.5;
+    }
+
+    .featured-bullets li::before {
+      content: "✓";
+      color: #f59e0b;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .featured-bullets strong {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    /* SERVICES */
+    .services-grid {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+
+    .service-card {
+      padding: 16px 18px; 
+      border-radius: 16px;
+      border: 1px solid var(--border-dark);
+      background: rgba(30, 41, 59, 0.6);
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    .service-icon {
+      width: 32px; 
+      height: 32px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #1d4ed8, #0ea5e9);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px; 
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    .service-title {
+      font-size: 18px; 
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: #ffffff;
+    }
+
+    .service-text {
+      font-size: 15px; 
+      color: #cbd5e1;
+    }
+
+    /* DOCTORS */
+    .doctor-card {
+      background: rgba(30, 41, 59, 0.6);
+      border: 1px solid var(--border-dark);
+      border-radius: 20px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: transform 0.2s ease;
+    }
+
+    .doctor-card:hover {
+      transform: translateY(-2px);
+      background: rgba(30, 41, 59, 0.8);
+      border-color: rgba(148, 163, 184, 0.6);
+    }
+
+    .doc-header {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .doc-photo {
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #60a5fa;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+    .doc-name {
+      font-size: 24px;
+      font-weight: 700;
+      color: #ffffff;
+      margin: 0 0 4px 0;
+      line-height: 1.2;
+    }
+
+    .doc-degrees {
+      font-size: 15px;
+      font-weight: 600;
+      color: #93c5fd; 
+      margin: 0;
+    }
+    
+    .doc-specialty {
+      display: inline-block;
+      font-size: 13px;
+      background: rgba(148, 163, 184, 0.2);
+      padding: 4px 12px;
+      border-radius: 999px;
+      color: #e5e7eb;
+      margin-top: 10px;
+    }
+
+    /* TWO-COL */
+    .two-col {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+      gap: 24px;
+      font-size: 16px; 
+    }
+    
+    .two-col-equal {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      font-size: 16px;
+    }
+
+    /* REVIEWS */
+    .review-quote {
+      font-size: 18px; 
+      font-style: italic;
+      color: #f8fafc;
+      margin-bottom: 12px;
+      padding-left: 14px;
+      border-left: 3px solid #3b82f6;
+    }
+
+    .review-meta {
+      font-size: 14px; 
+      color: #94a3b8;
+      margin-top: 16px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px; 
+      border-radius: var(--radius-pill);
+      font-size: 14px; 
+      font-weight: 500;
+      background: rgba(59, 130, 246, 0.2);
+      color: #bfdbfe;
+      border: 1px solid rgba(147, 197, 253, 0.4);
+    }
+
+    /* GALLERY */
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+
+    .photo-card {
+      border-radius: 18px;
+      overflow: hidden;
+      background: #0f172a;
+      border: 1px solid var(--border-dark);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.4);
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 180px; 
+      object-fit: cover;
+    }
+
+    .photo-caption {
+      padding: 10px 14px 12px;
+      font-size: 15px; 
+      color: #cbd5e1;
+      border-top: 1px solid rgba(51, 65, 85, 0.8);
+      background: rgba(15, 23, 42, 0.9);
+    }
+
+    .contact-label {
+      font-weight: 600;
+      color: #f8fafc;
+    }
+
+    /* FOOTER */
+    .footer {
+      margin-top: 32px;
+      font-size: 15px; 
+      color: #94a3b8;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+      padding: 0 10px;
+    }
+
+    .footer a {
+      color: #bfdbfe;
+      font-weight: 500;
+    }
+
+    /* MOBILE CTA */
+    .mobile-cta {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 12px 16px 16px;
+      background: rgba(15, 23, 42, 0.96);
+      display: flex;
+      justify-content: center;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      border-top: 1px solid rgba(51, 65, 85, 0.8);
+    }
+
+    .mobile-cta-inner {
+      width: 100%;
+      max-width: 480px;
+      display: flex;
+      gap: 12px;
+    }
+
+    .mobile-cta .btn {
+      flex: 1;
+      font-size: 16px; 
+      padding-block: 12px; 
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .hero-right {
+        margin-top: 10px;
+      }
+      .navbar {
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .nav-center {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        margin-top: 4px;
+      }
+      .two-col, .two-col-equal {
+        grid-template-columns: 1fr;
+      }
+      .page {
+        padding-bottom: 110px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .nav-actions {
+        display: none; 
+      }
+      .hero-title {
+        font-size: 28px;
+      }
+      .section-title {
+        font-size: 22px;
+      }
+      .doc-name {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="brand">
+        <div class="brand-logo">DT</div>
+        <div>
+          <div class="brand-text-main">Dental Trends</div>
+          <div class="brand-text-sub">Multi‑Speciality Dental Clinic · Dombivli (E)</div>
+        </div>
+      </div>
+
+      <div class="nav-center">
+        <nav class="nav-links">
+          <a href="#top" class="nav-link active">Home</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#doctors" class="nav-link">Doctors</a>
+          <a href="#reviews" class="nav-link">Reviews</a>
+          <a href="#gallery" class="nav-link">Gallery</a>
+        </nav>
+      </div>
+
+      <div class="nav-actions">
+        <div class="badge-rating">
+          <span class="badge-star">★</span>
+          5.0 · 204 reviews
+        </div>
+        <a
+          href="https://wa.me/919004592233?text=Hi%20Dental%20Trends%2C%20I%20would%20like%20to%20book%20a%20dental%20appointment.%20Please%20share%20available%20slots."
+          target="_blank"
+          rel="noopener"
+          class="btn btn-primary btn-icon"
+        >
+          WhatsApp
+        </a>
+        <a href="tel:+919004592233" class="btn btn-outline btn-icon">
+          Call now
+        </a>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-left">
+        <h1 class="hero-title">
+          Pain‑free, precise <span class="hero-highlight">dental care</span> for the whole family.
+        </h1>
+        <p class="hero-subtitle">
+          Dental Trends in Dombivli offers <strong>implants, root canals, braces, cosmetic smile makeovers</strong>
+          and <strong>gentle paediatric dentistry</strong> – all under one roof, with a strong focus on comfort
+          and clear explanation.
+        </p>
+        <div class="hero-cta">
+          <a
+            href="https://wa.me/919004592233?text=Hi%20Dental%20Trends%2C%20I%20would%20like%20to%20book%20a%20dental%20appointment.%20Please%20share%20today%E2%80%99s%20available%20slots."
+            target="_blank"
+            rel="noopener"
+            class="btn btn-primary btn-icon"
+          >
+            Book appointment on WhatsApp
+          </a>
+          <a href="tel:+919004592233" class="btn btn-outline btn-icon">
+            Call now
+          </a>
+        </div>
+        <p class="hero-note">
+          Located at Char Rasta, Manpada Road – above Phadke Watch Center, next to TJSB Bank.<br/>
+          Open today · Closes 9:00 PM.
+        </p>
+      </div>
+
+      <aside class="hero-right">
+        <h2 class="hero-small-title">Why patients choose us</h2>
+        <p class="hero-small-text">
+          5.0 ★ rating on Google from over 200 reviews. Patients often mention:
+        </p>
+        <ul class="contact-list">
+          <li>• All treatments performed by <strong>MDS specialists only</strong></li>
+          <li>• Gentle, pain‑controlled treatments</li>
+          <li>• Child‑friendly care with small gifts and positive reinforcement</li>
+          <li>• Detailed explanation of every step before starting</li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="section-header">
+        <div>
+          <div class="section-title">Treatments & services</div>
+          <p class="section-subtitle">
+            Comprehensive dental care for adults and children – with a focus on long‑term results and comfort.
+          </p>
+        </div>
+        <div class="section-badge">All procedures under one roof</div>
+      </div>
+
+      <!-- HIGHLIGHT BANNER FOR BRACES & ALIGNERS -->
+      <div class="featured-service">
+        <div class="featured-title">
+          <span style="font-size:26px;">✨</span> Braces and Aligners Highlight
+        </div>
+        <ul class="featured-bullets">
+          <li>
+            <span><strong>In-house Gold Medalist Orthodontist Dr. Vaibhav</strong> available, no wait time for appointments.</span>
+          </li>
+          <li>
+            <span><strong>Faster results and best care</strong> guaranteed for a perfect smile.</span>
+          </li>
+          <li>
+            <span><strong>Expert Care:</strong> All treatments are performed by MDS specialists only.</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- REGULAR SERVICES GRID -->
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">IM</div>
+          <div>
+            <div class="service-title">Dental implants</div>
+            <div class="service-text">
+              Single and multiple implants to replace missing teeth with a natural look and chewing strength.
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">CR</div>
+          <div>
+            <div class="service-title">Crowns & bridges</div>
+            <div class="service-text">
+              Metal‑ceramic and all‑ceramic caps to strengthen weak teeth, plus bridges to close gaps.
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">DN</div>
+          <div>
+            <div class="service-title">Dentures</div>
+            <div class="service-text">
+              Removable dentures for patients missing several or all teeth, designed for comfort and stable fit.
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">RC</div>
+          <div>
+            <div class="service-title">Root canal & fillings</div>
+            <div class="service-text">
+              Pain‑controlled root canal treatments followed by tooth‑coloured composite fillings.
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">SM</div>
+          <div>
+            <div class="service-title">Smile makeovers</div>
+            <div class="service-text">
+              Veneers, laminates, gum depigmentation and reshaping to correct gaps, stains and uneven teeth.
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">KD</div>
+          <div>
+            <div class="service-title">Kids’ dentistry</div>
+            <div class="service-text">
+              Gentle treatment for children with patient explanation and small gifts to reduce fear of the dentist.
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">SC</div>
+          <div>
+            <div class="service-title">Scaling & polishing</div>
+            <div class="service-text">
+              Deep cleaning to remove plaque and calculus, polishing and personalised brushing guidance.
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">XR</div>
+          <div>
+            <div class="service-title">Digital X‑rays</div>
+            <div class="service-text">
+              Low‑radiation digital X‑rays and oral examination, including screening for systemic conditions.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEET THE EXPERTS (DOCTORS SECTION) -->
+    <section class="section" id="doctors">
+      <div class="section-header">
+        <div>
+          <div class="section-title">Meet Our Experts</div>
+          <p class="section-subtitle">
+            Highly qualified MDS specialists dedicated to providing ethical, painless, and precise dental care.
+          </p>
+        </div>
+      </div>
+
+      <div class="two-col-equal">
+        <!-- CHIEF DENTIST -->
+        <div class="doctor-card">
+          <div class="doc-header">
+            <!-- AI Generated Female Doctor Photo -->
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=150&q=80" class="doc-photo" alt="Dr. Madhura Ambashikhar" />
+            <div>
+              <h3 class="doc-name">Dr. Madhura Ambashikhar</h3>
+              <div class="doc-degrees">BDS, MDS</div>
+            </div>
+          </div>
+          <div class="doc-specialty">Chief Dental Surgeon & Founder</div>
+          <ul class="featured-bullets">
+            <li>
+              <span><strong>Expert Care:</strong> Specializes in painless root canals, restorative, and cosmetic dentistry.</span>
+            </li>
+            <li>
+              <span><strong>Child-Friendly:</strong> Known by parents for her highly gentle approach, patience, and making kids feel completely at home.</span>
+            </li>
+            <li>
+              <span><strong>Patient First:</strong> Believes in ethical practice, transparent communication, and never forcing unnecessary treatments.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- ORTHODONTIST -->
+        <div class="doctor-card">
+          <div class="doc-header">
+            <!-- AI Generated Male Doctor Photo -->
+            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=150&q=80" class="doc-photo" alt="Dr. Vaibhav" />
+            <div>
+              <h3 class="doc-name">Dr. Vaibhav</h3>
+              <div class="doc-degrees">MDS - Orthodontics</div>
+            </div>
+          </div>
+          <div class="doc-specialty">Consultant Orthodontist</div>
+          <ul class="featured-bullets">
+            <li>
+              <span><strong>Gold Medalist:</strong> Nationally recognized for academic and clinical excellence in Orthodontics.</span>
+            </li>
+            <li>
+              <span><strong>Aligners & Braces:</strong> Expert in invisible clear aligners, ceramic braces, and complex bite corrections.</span>
+            </li>
+            <li>
+              <span><strong>In-House Specialist:</strong> Available directly at the clinic with no wait time, ensuring faster orthodontic results.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section" id="reviews">
+      <div class="section-header">
+        <div>
+          <div class="section-title">Patient reviews</div>
+          <p class="section-subtitle">
+            A consistent 5.0 rating on Google with more than 200 reviews from patients and parents.
+          </p>
+        </div>
+        <div class="section-badge">Real feedback</div>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <p class="review-quote">
+            “I would highly recommend her to anyone looking for high‑quality dental care.”
+          </p>
+          <p class="review-quote">
+            “She pampered her with small gifts during each session. My child is no longer afraid of the dentist.”
+          </p>
+          <p class="review-quote">
+            “Explained all treatment options clearly with pros and cons, and never forced anything.”
+          </p>
+          <p class="review-quote">
+            “Clinic is very clean and the doctor is very gentle. Root canal was almost painless.”
+          </p>
+        </div>
+
+        <div>
+          <div class="tag">Family‑friendly · Kids feel safe here</div>
+          <p style="margin-top: 12px; color: #cbd5e1;">
+            Parents appreciate that children are handled with patience, slow introduction to procedures and
+            small gifts that make the visit feel like a positive experience.
+          </p>
+          <div class="tag" style="margin-top: 20px;">Transparent communication</div>
+          <p style="margin-top: 12px; color: #cbd5e1;">
+            Adults often mention that their treatment plan, costs and home‑care instructions were explained clearly
+            before starting, so they felt informed and in control.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section" id="gallery">
+      <div class="section-header">
+        <div>
+          <div class="section-title">Clinic gallery</div>
+          <p class="section-subtitle">
+            A quick visual tour of Dental Trends – from reception to the dental chair and kids’ area.
+          </p>
+        </div>
+      </div>
+
+      <div class="photo-grid">
+        <div class="photo-card">
+          <!-- 1. RECEPTION IMAGE -->
+          <img src="https://www.image2url.com/r2/default/images/1776525703015-1ae5b9c1-14ce-4408-9c16-f6b29ce5ef69.jpeg" alt="Reception area" />
+          <div class="photo-caption">Bright reception area with comfortable seating while you wait.</div>
+        </div>
+
+        <div class="photo-card">
+          <!-- 2. DENTAL CHAIR IMAGE -->
+          <img src="https://www.image2url.com/r2/default/images/1776525597738-e4ca853d-a25a-4501-a625-74435bf2985f.jpeg" alt="Dental chair" />
+          <div class="photo-caption">Fully equipped dental operatory with modern, sterilised instruments.</div>
+        </div>
+
+        <div class="photo-card">
+          <!-- 3. CHILD CARE / KIDS CORNER IMAGE -->
+          <img src="https://www.image2url.com/r2/default/images/1776525759501-8b93086b-9600-4bfc-bea1-bc1745589931.jpeg" alt="Kids corner" />
+          <div class="photo-caption">Kid‑friendly space to keep children relaxed before their appointment.</div>
+        </div>
+
+        <div class="photo-card">
+          <!-- 4. CONSULTATION AREA IMAGE -->
+          <img src="https://www.image2url.com/r2/default/images/1776525865065-40887207-7954-4f43-8812-e63bb7340f8b.jpeg" alt="Consultation desk" />
+          <div class="photo-caption">Dedicated consultation space to explain treatment plans and options.</div>
+        </div>
+
+        <div class="photo-card">
+          <!-- 5. TEAM IMAGE -->
+          <img src="https://www.image2url.com/r2/default/images/1776525461657-7e1e341d-12de-476f-842e-34da7432b3c8.png" alt="Dental Trends team members" />
+          <div class="photo-caption">The Dental Trends team – focused on gentle care and follow‑up support.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="section-header">
+        <div>
+          <div class="section-title">Contact & location</div>
+          <p class="section-subtitle">
+            Have a question before booking? Use any of the options below to reach us.
+          </p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">Address:</span><br />
+              Char Rasta, 2nd Floor, Dongre Building,<br />
+              Manpada Rd, above Phadke Watch Center,<br />
+              next to TJSB Bank, Dombivli, Maharashtra 421201
+            </li>
+            <li>
+              <span class="contact-label">Phone:</span>
+              <a href="tel:+919004592233" style="color:#93c5fd;">090045 92233</a>
+            </li>
+            <li>
+              <span class="contact-label">WhatsApp:</span>
+              <a href="https://wa.me/919004592233" target="_blank" rel="noopener" style="color:#93c5fd;">Chat on WhatsApp</a>
+            </li>
+            <li>
+              <span class="contact-label">Timings:</span><br />
+              Open today · Closes 9:00 PM<br />
+              (Timings may vary on Sundays and holidays.)
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="tag">Directions</div>
+          <p style="margin-top: 12px; color: #cbd5e1;">
+            Search for “Dental Trends, Manpada Road, Dombivli” on Google Maps for live directions.
+            The clinic is on the 2nd floor of Dongre Building.
+          </p>
+          <p style="margin-top: 16px;">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Dental+Trends+Dombivli"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-outline btn-icon"
+            >
+              Open in Google Maps
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div>
+        © <span id="year"></span> Dental Trends · Dombivli (E)
+      </div>
+      <div>
+        Call: <a href="tel:+919004592233">090045 92233</a> ·
+        WhatsApp: <a href="https://wa.me/919004592233" target="_blank" rel="noopener">Chat now</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- STICKY MOBILE CTA -->
+  <div class="mobile-cta">
+    <div class="mobile-cta-inner">
+      <a
+        href="https://wa.me/919004592233?text=Hi%20Dental%20Trends%2C%20I%20would%20like%20to%20book%20a%20dental%20appointment.%20Please%20share%20available%20slots."
+        target="_blank"
+        rel="noopener"
+        class="btn btn-primary"
+      >
+        Book on WhatsApp
+      </a>
+      <a href="tel:+919004592233" class="btn btn-outline">
+        Call now
+      </a>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
